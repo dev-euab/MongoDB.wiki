@@ -6,9 +6,7 @@ En la mayoria de las ocasiones y mas con las que yo me he topado, siempre utiliz
 
 En esta ocasion utilizaremos un servicio popular llamado **[mLAB](https://mlab.com/home)** el cual nos ofrece un espacio gratuito de *500 MB* lo cual es suficiente para hacer pruebas y poner en marcha lo aprendido.
 
-[ [ src/1.png ] ]
+[[src/1.png]]
 
 La manera de obtener ese espacio gratuito es registrarse en la pagina y seguir los pasos que te menciona.
-
-# Imagen
 
